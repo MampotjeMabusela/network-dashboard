@@ -1,0 +1,2 @@
+# Install after requirements.txt for local packet capture (optional; not used on cloud)
+scapy>=2.5.0
